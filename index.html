@@ -190,6 +190,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 @media (max-width:960px){.clases-extra{grid-template-columns:1fr}}
 /* Testimonios de alumnos/as en Clases */
 .testi-clases{margin-top:40px}
+.testi-pers{grid-column:1/-1;margin-top:8px}
+.testi-pers .testi-card{border-top-color:var(--verde-osc)}
 .testi-clases h3{font-size:30px;line-height:1.15;margin-bottom:18px}
 .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .testi-card{margin:0;background:var(--blanco);border-radius:22px;padding:24px 24px 22px;display:flex;flex-direction:column;gap:14px;border-top:5px solid var(--turquesa)}
@@ -250,6 +252,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .aviso-novedad{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:8px 16px 8px 8px;border-radius:999px;background:var(--blanco);border:1px solid var(--beige-osc);font-size:15px;font-weight:600;text-decoration:none;color:var(--turquesa-prof);max-width:100%}
 .aviso-novedad span{background:var(--dorado);color:var(--texto);font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:999px;flex:none}
 .aviso-novedad::after{content:"→"}
+.franja-novedad{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 14px;padding:12px 20px;background:var(--turquesa-prof);color:var(--blanco);text-decoration:none;font-size:15px;line-height:1.35;text-align:center}
+.franja-novedad .tag{background:var(--dorado);color:var(--texto);font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.franja-novedad .ir{font-weight:700;color:var(--amarillo);text-decoration:underline;text-underline-offset:3px}
 .exp-destacada{scroll-margin-top:90px;box-shadow:0 10px 30px rgba(19,75,71,.12)}
 .exp-destacada .novedad{align-self:flex-start;background:var(--dorado);color:var(--texto);font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:5px 12px;border-radius:999px}
 .exp-destacada .btn{align-self:flex-start;margin-top:4px}
@@ -342,6 +347,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <main id="inicio">
 
+  <!-- NOVEDAD arriba de todo: Stretching flow en la naturaleza -->
+  <a class="franja-novedad" href="#stretching-naturaleza"><span class="tag">Novedad</span><span class="txt"><strong>Stretching flow en la naturaleza</strong> · Sábados 9 h · Velódromo de Lanús Este · Desde enero · Clases de 1&nbsp;h&nbsp;30</span><span class="ir">Quiero sumarme →</span></a>
+
   <!-- ============ 1. PORTADA ============ -->
   <section class="portada">
     <div class="wrap">
@@ -352,7 +360,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <a class="btn" href="#clases">Conocé mis clases</a>
           <a class="btn btn-borde" href="#propuestas">Descubrí mis propuestas</a>
         </div>
-        <a class="aviso-novedad" href="#stretching-naturaleza"><span>Novedad</span>Stretching flow en la naturaleza · sábados de enero</a>
+        <a class="aviso-novedad" href="#stretching-naturaleza"><span>Novedad</span>Stretching flow en la naturaleza · sábados 9 h desde enero</a>
       </div>
       <div class="portada-foto">
         <div class="sol" aria-hidden="true"></div>
@@ -535,26 +543,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         </div>
       </div>
 
-      <!-- TESTIMONIOS DE CLASES: textuales, copiados por Luciana (nov 2026) -->
-      <div class="testi-clases">
-        <div class="ceja">Testimonios</div>
-        <h3>Lo que dicen quienes toman clases conmigo</h3>
-        <div class="testi-grid">
-          <figure class="testi-card">
-            <blockquote>¡Hola por acá Michelle! Entreno hace unos meses con Lu haciendo yoga y lo que más me gusta es que me puede hacer personalizado y sumar también técnicas de streching y pilates. ¡Siempre en cada clase escucha como estoy como está mi cuerpo y adapta la clase a mí sentir, eso es supervalorable! También que me cuida por qué tengo hernias y un problema en la mandíbula. ¡La súper recomiendo siempre que puedo!</blockquote>
-            <figcaption>Michelle<small>Hace 1 año</small></figcaption>
-          </figure>
-          <figure class="testi-card">
-            <blockquote>Recomiendo mucho a Lu como profesora de yoga, tiene un gran compromiso y responsabilidad por esta disciplina. Enseña el yoga con devoción, simpleza y profundidad. Sus clases son muy orgánicas de asimilar, y se ajustan a lo que el cuerpo/mente esté precisando. Estoy muy agradecida de tomar clases con ella porque siento que aprendo e integro el conocimiento para luego continuar con las herramientas de la práctica en mi casa. Gracias Lu por dedicarle tanto amor a compartir el yoga y su filosofía.</blockquote>
-            <figcaption>Neva Conde<small>Hace 2 años</small></figcaption>
-          </figure>
-          <figure class="testi-card">
-            <blockquote>Súper recomendable! Luciana es muy profesional y muy paciente. Personalmente me ayudó muchísimo a mejorar en mi práctica y su pasión por la disciplina me estimula a mejorar mis hábitos constantemente.</blockquote>
-            <figcaption>Mario Villanueva</figcaption>
-          </figure>
-        </div>
-      </div>
-
       <div class="centro-acc">
         <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20consultar%20por%20las%20clases%20grupales">Consultar disponibilidad por WhatsApp</a>
       </div>
@@ -587,6 +575,26 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <li>Elegís clase individual o un pack personalizado, con promociones. Consultame los valores.</li>
         </ol>
         <div><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20consultar%20por%20clases%20personalizadas">Consultar clases personalizadas</a></div>
+      </div>
+
+      <!-- TESTIMONIOS (clases personalizadas): textuales, copiados por Luciana (nov 2026) -->
+      <div class="testi-clases testi-pers">
+        <div class="ceja">Testimonios</div>
+        <h3>Lo que dicen quienes toman clases conmigo</h3>
+        <div class="testi-grid">
+          <figure class="testi-card">
+            <blockquote>¡Hola por acá Michelle! Entreno hace unos meses con Lu haciendo yoga y lo que más me gusta es que me puede hacer personalizado y sumar también técnicas de streching y pilates. ¡Siempre en cada clase escucha como estoy como está mi cuerpo y adapta la clase a mí sentir, eso es supervalorable! También que me cuida por qué tengo hernias y un problema en la mandíbula. ¡La súper recomiendo siempre que puedo!</blockquote>
+            <figcaption>Michelle<small>Hace 1 año</small></figcaption>
+          </figure>
+          <figure class="testi-card">
+            <blockquote>Recomiendo mucho a Lu como profesora de yoga, tiene un gran compromiso y responsabilidad por esta disciplina. Enseña el yoga con devoción, simpleza y profundidad. Sus clases son muy orgánicas de asimilar, y se ajustan a lo que el cuerpo/mente esté precisando. Estoy muy agradecida de tomar clases con ella porque siento que aprendo e integro el conocimiento para luego continuar con las herramientas de la práctica en mi casa. Gracias Lu por dedicarle tanto amor a compartir el yoga y su filosofía.</blockquote>
+            <figcaption>Neva Conde<small>Hace 2 años</small></figcaption>
+          </figure>
+          <figure class="testi-card">
+            <blockquote>Súper recomendable! Luciana es muy profesional y muy paciente. Personalmente me ayudó muchísimo a mejorar en mi práctica y su pasión por la disciplina me estimula a mejorar mis hábitos constantemente.</blockquote>
+            <figcaption>Mario Villanueva</figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </section>
@@ -625,7 +633,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <figure class="testi-coach">
           <div class="ceja">Testimonio</div>
           <blockquote>“Te quería agradecer por todo el proceso, me ayudó 100% en lo laboral, que era mi objetivo principal, y a cómo afrontar los días. Estos días que pasaron fueron complicados y saber cómo procesarlos, pasarlos, cómo vivir el trayecto sin correr atrás del objetivo… que sí, el resultado va a llegar, pero en el mientras tanto también quiero vivirlo y disfrutarlo. Agradecerte todo eso, porque estoy muy feliz y aliviada. Y para sumar todo esto, saber que también tengo herramientas para lo personal. Gracias, gracias, gracias 🙏✨”</blockquote>
-          <figcaption>Camila D. · proceso de coaching</figcaption>
+          <figcaption>Camila De Luca · proceso de coaching transformacional</figcaption>
         </figure>
         <p class="nota">El coaching no reemplaza una terapia ni la atención de un profesional de la salud.</p>
         <div><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20saber%20m%C3%A1s%20sobre%20el%20coaching">Consultar por el acompañamiento</a></div>
@@ -644,21 +652,23 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="ceja">Talleres y experiencias</div>
         <h2>Experiencias para conectar, explorar y expandirte</h2>
         <p>Encuentros y propuestas grupales que integran movimiento consciente, yoga, respiración, meditación, autoconocimiento y bienestar integral.</p>
-        <!-- PROPUESTA DESTACADA: Stretching flow en la naturaleza, sábados de enero 2027. Velódromo de Lanús Este, 9 h. -->
+        <!-- PROPUESTA DESTACADA: Stretching flow en la naturaleza, sábados de enero 2027. Velódromo de Lanús Este (a confirmar), 9 h, 1 h 30. Valores por privado. -->
         <div class="exp-destacada" id="stretching-naturaleza">
           <!-- FOTO DEL TALLER "Cuerpo y encuentro": va acá cuando Luciana la suba -->
           <span class="novedad">Novedad</span>
-          <div class="cuando">Enero 2027 · Todos los sábados · 9:00 h · Velódromo de Lanús Este</div>
+          <div class="cuando">Desde enero 2027 · Todos los sábados · 9:00 h</div>
           <h3>Stretching flow en la naturaleza</h3>
           <p>Para todas las personas que quieran empezar a moverse: ejercicios de movilidad para sentirte más liviana/o, con menos tensiones y más movimiento en tu cuerpo, en bienestar y sin tanta rigidez. Al aire libre, fresquito, temprano a la mañana, para arrancar el fin de semana con buena onda.</p>
           <ul>
-            <li>Duración: 1 h 30 aprox.</li>
+            <li>Lugar: Velódromo de Lanús Este (a confirmar)</li>
+            <li>Clases de 1 h 30</li>
+            <li>Comienzan en enero</li>
             <li>No hace falta experiencia previa</li>
             <li>Traé tu mat o una mantita</li>
             <li>Llegá puntual</li>
-            <li>Lugar: Velódromo de Lanús Este</li>
           </ul>
-          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20info%20sobre%20Stretching%20flow%20en%20la%20naturaleza%20%28s%C3%A1bados%20de%20enero%29%20a%20las%209%20en%20el%20Vel%C3%B3dromo%20de%20Lan%C3%BAs%20Este%3A%20valor%20y%20c%C3%B3mo%20me%20anoto.">Quiero sumarme · Info y valor por WhatsApp</a>
+          <p><strong>¿Querés sumarte?</strong> Escribime por WhatsApp y te sumo al grupo. Los valores te los paso por privado.</p>
+          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20sumarme%20a%20Stretching%20flow%20en%20la%20naturaleza%20%28s%C3%A1bados%209%20h%2C%20Vel%C3%B3dromo%20de%20Lan%C3%BAs%2C%20desde%20enero%29.%20%C2%BFMe%20pas%C3%A1s%20info%20y%20valores%3F">Quiero sumarme · Escribime por WhatsApp</a>
         </div>
         <div class="exp-grid">
           <div><strong>Talleres de movimiento</strong><span>Fechas a confirmar</span></div>

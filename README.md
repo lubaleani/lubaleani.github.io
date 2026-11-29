@@ -21,3 +21,8 @@ En `index.html`, buscá el bloque `HORARIOS` y editá el texto de cada día.
 
 ## Testimonios en Clases (nov 2026)
 - Tres testimonios textuales que copió Luciana: Michelle (hace 1 año), Neva Conde (hace 2 años) y Mario Villanueva. Van al final de "Clases y horarios" (`.testi-clases`).
+
+## Cambios 29/11/2026 (tarde)
+- Los 3 testimonios (Michelle, Neva Conde, Mario Villanueva) se movieron a Clases personalizadas.
+- Testimonio de coaching firmado "Camila De Luca" (Luciana confirmó el apellido).
+- Stretching flow en la naturaleza: sábados 9 h, Velódromo de Lanús Este (a confirmar), clases de 1 h 30, desde enero, valores por privado. Franja "Novedad" arriba de todo en la página.
