@@ -188,6 +188,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .caja p{font-size:17px;color:var(--texto-suave)}
 .caja.c-verde{background:var(--verde)} .caja.c-azul{background:var(--azul)} .caja.c-amarillo{background:#FBF1CB}
 @media (max-width:960px){.clases-extra{grid-template-columns:1fr}}
+/* Testimonios de alumnos/as en Clases */
+.testi-clases{margin-top:40px}
+.testi-clases h3{font-size:30px;line-height:1.15;margin-bottom:18px}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.testi-card{margin:0;background:var(--blanco);border-radius:22px;padding:24px 24px 22px;display:flex;flex-direction:column;gap:14px;border-top:5px solid var(--turquesa)}
+.testi-card blockquote{margin:0;font-size:16px;line-height:1.6;font-style:italic;color:var(--texto);flex:1}
+.testi-card blockquote::before{content:"“";display:block;font-family:var(--f-titulo);font-style:normal;font-size:48px;line-height:.6;color:var(--turquesa);margin-bottom:6px}
+.testi-card figcaption{font-weight:700;color:var(--turquesa-prof)}
+.testi-card figcaption small{display:block;font-weight:600;font-size:13px;color:var(--texto-suave)}
+@media (max-width:960px){.testi-grid{grid-template-columns:1fr}}
 /* Foto de la sección Clases y horarios (al lado del título) */
 .clases-cabecera{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:40px;align-items:center;margin-bottom:36px}
 .clases-cabecera .titulo-sec{margin-bottom:0}
@@ -522,6 +532,26 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <h3>Para empezar</h3>
           <p>Escribime por WhatsApp contándome qué clase te interesa y te paso disponibilidad, valores y todo lo que necesitás saber.</p>
           <p>No hace falta experiencia previa.</p>
+        </div>
+      </div>
+
+      <!-- TESTIMONIOS DE CLASES: textuales, copiados por Luciana (nov 2026) -->
+      <div class="testi-clases">
+        <div class="ceja">Testimonios</div>
+        <h3>Lo que dicen quienes toman clases conmigo</h3>
+        <div class="testi-grid">
+          <figure class="testi-card">
+            <blockquote>¡Hola por acá Michelle! Entreno hace unos meses con Lu haciendo yoga y lo que más me gusta es que me puede hacer personalizado y sumar también técnicas de streching y pilates. ¡Siempre en cada clase escucha como estoy como está mi cuerpo y adapta la clase a mí sentir, eso es supervalorable! También que me cuida por qué tengo hernias y un problema en la mandíbula. ¡La súper recomiendo siempre que puedo!</blockquote>
+            <figcaption>Michelle<small>Hace 1 año</small></figcaption>
+          </figure>
+          <figure class="testi-card">
+            <blockquote>Recomiendo mucho a Lu como profesora de yoga, tiene un gran compromiso y responsabilidad por esta disciplina. Enseña el yoga con devoción, simpleza y profundidad. Sus clases son muy orgánicas de asimilar, y se ajustan a lo que el cuerpo/mente esté precisando. Estoy muy agradecida de tomar clases con ella porque siento que aprendo e integro el conocimiento para luego continuar con las herramientas de la práctica en mi casa. Gracias Lu por dedicarle tanto amor a compartir el yoga y su filosofía.</blockquote>
+            <figcaption>Neva Conde<small>Hace 2 años</small></figcaption>
+          </figure>
+          <figure class="testi-card">
+            <blockquote>Súper recomendable! Luciana es muy profesional y muy paciente. Personalmente me ayudó muchísimo a mejorar en mi práctica y su pasión por la disciplina me estimula a mejorar mis hábitos constantemente.</blockquote>
+            <figcaption>Mario Villanueva</figcaption>
+          </figure>
         </div>
       </div>
 

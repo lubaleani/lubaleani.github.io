@@ -18,3 +18,6 @@ En `index.html`, buscá el bloque `HORARIOS` y editá el texto de cada día.
 - Clase online todos los viernes a las 10:00, queda grabada (pedido de Luciana, nov 2026).
 - Aparece en el cuadro de horarios (columna Viernes, color rosa `a-online`) y destacada debajo, con botón de WhatsApp propio (`#movimiento-online`).
 - Pendiente: link/plataforma de la clase y valor (no se publican hasta que Luciana los pase).
+
+## Testimonios en Clases (nov 2026)
+- Tres testimonios textuales que copió Luciana: Michelle (hace 1 año), Neva Conde (hace 2 años) y Mario Villanueva. Van al final de "Clases y horarios" (`.testi-clases`).
