@@ -178,6 +178,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .caja p{font-size:17px;color:var(--texto-suave)}
 .caja.c-verde{background:var(--verde)} .caja.c-azul{background:var(--azul)} .caja.c-amarillo{background:#FBF1CB}
 @media (max-width:960px){.clases-extra{grid-template-columns:1fr}}
+/* Fotos de clases (galería arriba de los horarios) */
+.galeria-clases{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 0 32px}
+.galeria-clases figure{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:3/4;background:var(--aguamarina)}
+.galeria-clases img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.galeria-clases{grid-template-columns:1fr 1fr;gap:12px}.galeria-clases figure{border-radius:18px}}
 .centro-acc{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
 
 /* Bloques de detalle */
@@ -389,6 +394,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="ceja">Clases grupales en Lanús</div>
         <h2>Clases y horarios</h2>
         <p>Elegí la actividad y el día que mejor te quedan. Escribime para consultar disponibilidad y reservar tu lugar.</p>
+      </div>
+
+      <!-- FOTOS DE CLASES: fotos de Luciana practicando (carpeta FOTOS STRETCHING del Drive). Para cambiar una, reemplazá el archivo en images/ con el mismo nombre. -->
+      <div class="galeria-clases">
+        <figure><img src="images/clases-torsion.jpg" alt="Luciana sentada en una torsión, tomándose el pie por detrás de la cabeza" width="720" height="957" loading="lazy"></figure>
+        <figure><img src="images/clases-apertura.jpg" alt="Luciana en apertura de piernas con bloques de yoga" width="720" height="957" loading="lazy"></figure>
+        <figure><img src="images/clases-arco.jpg" alt="Luciana en postura de arco con una pierna elevada" width="720" height="957" loading="lazy"></figure>
+        <figure><img src="images/clases-estiramiento.jpg" alt="Luciana sonriendo, acostada, estirando una pierna detrás de la cabeza" width="720" height="957" loading="lazy"></figure>
       </div>
 
       <div class="leyenda" aria-hidden="true">
