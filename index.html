@@ -211,6 +211,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .exp-grid div{background:var(--beige);border-radius:18px;padding:16px 18px}
 .exp-grid strong{display:block;font-size:17px}
 .exp-grid span{font-size:15px;color:var(--texto-suave)}
+.exp-destacada{background:var(--aguamarina);border-radius:22px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;border-left:6px solid var(--turquesa)}
+.exp-destacada .cuando{font-size:14px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--turquesa-prof)}
+.exp-destacada h3{font-size:28px;line-height:1.1}
+.exp-destacada p{font-size:16px;color:var(--texto)}
+.exp-destacada ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.exp-destacada li{background:var(--blanco);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600;color:var(--turquesa-prof)}
 @media (max-width:900px){
   .detalle .wrap{grid-template-columns:1fr;gap:32px}
   .det-invertido .foto-det{order:0}
@@ -533,9 +539,21 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="ceja">Talleres y experiencias</div>
         <h2>Experiencias para conectar, explorar y expandirte</h2>
         <p>Encuentros y propuestas grupales que integran movimiento consciente, yoga, respiración, meditación, autoconocimiento y bienestar integral.</p>
+        <!-- PROPUESTA DESTACADA: Stretching flow en la naturaleza, sábados de enero 2027. Lugar a confirmar. -->
+        <div class="exp-destacada">
+          <div class="cuando">Enero 2027 · Todos los sábados · 9:30 h</div>
+          <h3>Stretching flow en la naturaleza</h3>
+          <p>Para todas las personas que quieran empezar a moverse: ejercicios de movilidad para sentirte más liviana/o, con menos tensiones y más movimiento en tu cuerpo, en bienestar y sin tanta rigidez. Al aire libre, fresquito, temprano a la mañana, para arrancar el fin de semana con buena onda.</p>
+          <ul>
+            <li>Duración: 1 h 30 aprox.</li>
+            <li>No hace falta experiencia previa</li>
+            <li>Traé tu mat o una mantita</li>
+            <li>Llegá puntual</li>
+            <li>Lugar: consultá por WhatsApp</li>
+          </ul>
+        </div>
         <div class="exp-grid">
           <div><strong>Talleres de movimiento</strong><span>Fechas a confirmar</span></div>
-          <div><strong>Encuentros en la naturaleza</strong><span>Stretching y yoga al aire libre. Fecha y lugar a confirmar</span></div>
           <div><strong>Yoga y meditación</strong><span>Encuentros y círculos grupales</span></div>
           <div><strong>Sanación akáshica</strong><span>Sesión individual con visualización y meditación guiada. Online, Lanús Oeste o a domicilio</span></div>
           <div><strong>Iniciación akáshica · Nivel I</strong><span>Aprendé a abrir tus propios registros. 4 encuentros de 2 h 30, online</span></div>
