@@ -13,3 +13,8 @@ En `index.html`, buscá el bloque `HORARIOS` y editá el texto de cada día.
 - `foto-experiencias.jpg` (reemplazada): sección Talleres y experiencias. Luciana guiando meditación al aire libre, remera rosa, plantas y tapiz de Ganesha (foto IMG_6642 que mandó por chat).
 - `foto-experiencias-card.jpg`: tarjeta 04 de propuestas. Luciana meditando frente al tapiz de Ganesha (IMG_6649, por chat).
 - `foto-personalizadas.jpg`: Clases personalizadas (sección y tarjeta). Collage provisorio de 3 fotos de Luciana practicando (apertura con bloques, arco, estiramiento acostada; carpeta FOTOS STRETCHINGNG). Reemplazar por fotos con alumnos cuando Luciana las suba con su permiso.
+
+## Movimiento consciente online (viernes 10 h)
+- Clase online todos los viernes a las 10:00, queda grabada (pedido de Luciana, nov 2026).
+- Aparece en el cuadro de horarios (columna Viernes, color rosa `a-online`) y destacada debajo, con botón de WhatsApp propio (`#movimiento-online`).
+- Pendiente: link/plataforma de la clase y valor (no se publican hasta que Luciana los pase).
