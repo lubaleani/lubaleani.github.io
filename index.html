@@ -198,6 +198,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pasos{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;counter-reset:paso}
 .pasos li{position:relative;padding:12px 16px 12px 54px;border-radius:16px;background:var(--blanco);font-size:17px;counter-increment:paso}
 .pasos li::before{content:counter(paso);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--turquesa-osc);color:var(--blanco);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.trayectoria{display:flex;flex-direction:column;gap:12px;background:var(--blanco);border-radius:22px;padding:20px 22px}
+.trayectoria h3{font-size:26px}
+.trayectoria .lista-check{grid-template-columns:1fr}
 .lista-check{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
 .lista-check li{position:relative;padding-left:30px;font-size:17px}
 .lista-check li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--turquesa);box-shadow:inset 0 0 0 4px var(--aguamarina)}
@@ -612,8 +615,21 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="ceja">Sobre mí</div>
         <h2>Soy Luciana Baleani</h2>
         <p>Coach ontológica profesional e instructora de yoga, stretching y movimiento consciente.</p>
-        <p>Mi camino de transformación personal empezó por mi propio cuerpo. Bailo desde los 16 y, años después, trabajando en un banco, me sentía rígida y con mucho caos mental. También atravesé conflictos en la relación con mi cuerpo: empecé un proceso para desprogramar creencias que me ayudó a bajar de peso y a tener un cuerpo más liviano, flexible y con más amplitud de movimiento para mi vida diaria.</p>
-        <p>Conocí la meditación en un retiro Vipassana de 10 días. Después viajé a la India, donde conviví 10 días en comunidad en un ashram y aprendí el estilo de vida yóguico. Esas herramientas, junto con un proceso de coaching corporal, me ayudan a volver a mi centro y conectar con mi esencia. Desde ahí ofrezco lo que hoy brindo.</p>
+        <p>Mi camino de transformación empezó por la danza. Años después, mientras trabajaba en un banco, un proceso de coaching transformacional me mostró muchas creencias que me impedían conectar con mi ser. Ahí sentí que desperté espiritualmente.</p>
+        <p>Empecé a conectar con el reiki y los registros akáshicos. Conocí la meditación en un retiro Vipassana de 10 días y viví 10 días en comunidad en un ashram de la India, donde aprendí el estilo de vida yóguico. También sané la relación con mi cuerpo: desprogramé creencias que me ayudaron a bajar de peso y a tener un cuerpo más liviano, flexible y con más amplitud de movimiento.</p>
+        <p>Me certifiqué como coach ontológica y empecé a acompañar procesos de transformación personal. Mi primer taller, <em>Movete para transformarte</em>, reunió a 11 personas, un número mágico para mí porque es un número maestro. Ahí decidí dejar el banco y dedicarme a crear talleres y experiencias de transformación.</p>
+        <p>Hoy mi proyecto es <strong>Biomovimiento</strong>, mi método propio: integra el coaching corporal con herramientas del yoga y la flexibilidad para conectar con el cuerpo y llevarte preguntas y distinciones que te permitan verte como posibilidad.</p>
+        <div class="trayectoria">
+          <h3>Mi recorrido</h3>
+          <ul class="lista-check">
+            <li>Más de 70 sesiones de coaching online</li>
+            <li>13 iniciaciones grupales de registros akáshicos</li>
+            <li>Clases de stretching y yoga en distintos lugares de Capital Federal y Buenos Aires</li>
+            <li>Círculo de mujeres y ceremonia de cacao en el evento Luz Radiante</li>
+            <li>Cursos online de conexión con el cuerpo a través de rituales de luna llena</li>
+            <li>Talleres y experiencias creativas de transformación personal</li>
+          </ul>
+        </div>
         <p>Mi propósito es crear espacios donde puedas reconectar con vos, recuperar confianza y aprender herramientas para verte como posibilidad en tu vida. Creo que el movimiento es una herramienta trascendental para transformarnos.</p>
         <div class="formacion">
           <h3>Formación</h3>
