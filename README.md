@@ -27,3 +27,4 @@ En `index.html`, buscá el bloque `HORARIOS` y editá el texto de cada día.
 - Testimonio de coaching firmado "Camila De Luca" (Luciana confirmó el apellido).
 - Stretching flow en la naturaleza: sábados 9 h, Velódromo de Lanús Este (a confirmar), clases de 1 h 30, desde enero, valores por privado. Franja "Novedad" arriba de todo en la página.
 - Sección "Lo que dicen mis alumnos y alumnas": Julia arriba y debajo todos los testimonios (Michelle, Neva, Mario, Camila). También siguen en Clases personalizadas y Coaching.
+- Botón "Reservá tu primera clase gratis" → perfil de Superprof, en Clases y horarios (recuadro con estrellas) y en Contacto, con la frase que pidió Luciana.
