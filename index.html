@@ -220,6 +220,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .exp-grid strong{display:block;font-size:17px}
 .exp-grid span{font-size:15px;color:var(--texto-suave)}
 .exp-destacada{background:var(--aguamarina);border-radius:22px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;border-left:6px solid var(--turquesa)}
+.aviso-novedad{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:8px 16px 8px 8px;border-radius:999px;background:var(--blanco);border:1px solid var(--beige-osc);font-size:15px;font-weight:600;text-decoration:none;color:var(--turquesa-prof);max-width:100%}
+.aviso-novedad span{background:var(--dorado);color:var(--texto);font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:999px;flex:none}
+.aviso-novedad::after{content:"→"}
+.exp-destacada{scroll-margin-top:90px;box-shadow:0 10px 30px rgba(19,75,71,.12)}
+.exp-destacada .novedad{align-self:flex-start;background:var(--dorado);color:var(--texto);font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.exp-destacada .btn{align-self:flex-start;margin-top:4px}
 .exp-destacada .cuando{font-size:14px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--turquesa-prof)}
 .exp-destacada h3{font-size:28px;line-height:1.1}
 .exp-destacada p{font-size:16px;color:var(--texto)}
@@ -317,6 +323,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <a class="btn" href="#clases">Conocé mis clases</a>
           <a class="btn btn-borde" href="#propuestas">Descubrí mis propuestas</a>
         </div>
+        <a class="aviso-novedad" href="#stretching-naturaleza"><span>Novedad</span>Stretching flow en la naturaleza · sábados de enero</a>
       </div>
       <div class="portada-foto">
         <div class="sol" aria-hidden="true"></div>
@@ -563,7 +570,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <h2>Experiencias para conectar, explorar y expandirte</h2>
         <p>Encuentros y propuestas grupales que integran movimiento consciente, yoga, respiración, meditación, autoconocimiento y bienestar integral.</p>
         <!-- PROPUESTA DESTACADA: Stretching flow en la naturaleza, sábados de enero 2027. Lugar a confirmar. -->
-        <div class="exp-destacada">
+        <div class="exp-destacada" id="stretching-naturaleza">
+          <!-- FOTO DEL TALLER "Cuerpo y encuentro": va acá cuando Luciana la suba -->
+          <span class="novedad">Novedad</span>
           <div class="cuando">Enero 2027 · Todos los sábados · 9:30 h</div>
           <h3>Stretching flow en la naturaleza</h3>
           <p>Para todas las personas que quieran empezar a moverse: ejercicios de movilidad para sentirte más liviana/o, con menos tensiones y más movimiento en tu cuerpo, en bienestar y sin tanta rigidez. Al aire libre, fresquito, temprano a la mañana, para arrancar el fin de semana con buena onda.</p>
@@ -574,6 +583,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
             <li>Llegá puntual</li>
             <li>Lugar: consultá por WhatsApp</li>
           </ul>
+          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20info%20sobre%20Stretching%20flow%20en%20la%20naturaleza%20%28s%C3%A1bados%20de%20enero%29%3A%20valor%2C%20lugar%20y%20c%C3%B3mo%20me%20anoto.">Quiero sumarme · Info y valor por WhatsApp</a>
         </div>
         <div class="exp-grid">
           <div><strong>Talleres de movimiento</strong><span>Fechas a confirmar</span></div>
