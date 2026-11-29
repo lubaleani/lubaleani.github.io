@@ -301,6 +301,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .test-texto cite{font-style:normal;font-size:16px;font-weight:700;color:var(--aguamarina)}
 .test-texto cite a{color:var(--aguamarina)}
 @media (max-width:760px){.testimonios .wrap{grid-template-columns:1fr;justify-items:center;text-align:center}.test-foto{width:200px}}
+.testimonios .wrap.testi-todos{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:stretch;justify-items:stretch;text-align:left;margin-top:48px}
+.testi-todos .testi-card{border-top-color:var(--amarillo)}
+@media (max-width:760px){.testimonios .wrap.testi-todos{grid-template-columns:1fr;text-align:left}}
 
 /* Contacto */
 .contacto{background:linear-gradient(180deg,var(--aguamarina),var(--blanco))}
@@ -743,10 +746,29 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <img src="images/grupo-alumnas.jpg" alt="Alumnas de Luciana" width="680" height="906" loading="lazy">
       </div>
       <div class="test-texto">
-        <div class="ceja">Lo que dicen mis alumnas</div>
+        <div class="ceja">Lo que dicen mis alumnos y alumnas</div>
         <blockquote>“Hace un año que Luciana es mi profesora y me cambió la vida: me siento otra persona.”</blockquote>
         <cite>Julia Guillen · <a href="https://www.instagram.com/juliaguillennn/">@juliaguillennn</a></cite>
       </div>
+    </div>
+    <!-- TODOS LOS TESTIMONIOS (también aparecen en Clases personalizadas y Coaching) -->
+    <div class="wrap testi-todos">
+          <figure class="testi-card">
+            <blockquote>¡Hola por acá Michelle! Entreno hace unos meses con Lu haciendo yoga y lo que más me gusta es que me puede hacer personalizado y sumar también técnicas de streching y pilates. ¡Siempre en cada clase escucha como estoy como está mi cuerpo y adapta la clase a mí sentir, eso es supervalorable! También que me cuida por qué tengo hernias y un problema en la mandíbula. ¡La súper recomiendo siempre que puedo!</blockquote>
+            <figcaption>Michelle<small>Clases · hace 1 año</small></figcaption>
+          </figure>
+          <figure class="testi-card">
+            <blockquote>Recomiendo mucho a Lu como profesora de yoga, tiene un gran compromiso y responsabilidad por esta disciplina. Enseña el yoga con devoción, simpleza y profundidad. Sus clases son muy orgánicas de asimilar, y se ajustan a lo que el cuerpo/mente esté precisando. Estoy muy agradecida de tomar clases con ella porque siento que aprendo e integro el conocimiento para luego continuar con las herramientas de la práctica en mi casa. Gracias Lu por dedicarle tanto amor a compartir el yoga y su filosofía.</blockquote>
+            <figcaption>Neva Conde<small>Clases de yoga · hace 2 años</small></figcaption>
+          </figure>
+          <figure class="testi-card">
+            <blockquote>Súper recomendable! Luciana es muy profesional y muy paciente. Personalmente me ayudó muchísimo a mejorar en mi práctica y su pasión por la disciplina me estimula a mejorar mis hábitos constantemente.</blockquote>
+            <figcaption>Mario Villanueva<small>Clases</small></figcaption>
+          </figure>
+          <figure class="testi-card">
+            <blockquote>Te quería agradecer por todo el proceso, me ayudó 100% en lo laboral, que era mi objetivo principal, y a cómo afrontar los días. Estos días que pasaron fueron complicados y saber cómo procesarlos, pasarlos, cómo vivir el trayecto sin correr atrás del objetivo… que sí, el resultado va a llegar, pero en el mientras tanto también quiero vivirlo y disfrutarlo. Agradecerte todo eso, porque estoy muy feliz y aliviada. Y para sumar todo esto, saber que también tengo herramientas para lo personal. Gracias, gracias, gracias 🙏✨</blockquote>
+            <figcaption>Camila De Luca<small>Proceso de coaching transformacional</small></figcaption>
+          </figure>
     </div>
   </section>
 
