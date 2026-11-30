@@ -257,9 +257,20 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .aviso-novedad{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:8px 16px 8px 8px;border-radius:999px;background:var(--blanco);border:1px solid var(--beige-osc);font-size:15px;font-weight:600;text-decoration:none;color:var(--turquesa-prof);max-width:100%}
 .aviso-novedad span{background:var(--dorado);color:var(--texto);font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:999px;flex:none}
 .aviso-novedad::after{content:"→"}
-.franja-novedad{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 14px;padding:12px 20px;background:var(--turquesa-prof);color:var(--blanco);text-decoration:none;font-size:15px;line-height:1.35;text-align:center}
-.franja-novedad .tag{background:var(--dorado);color:var(--texto);font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
-.franja-novedad .ir{font-weight:700;color:var(--amarillo);text-decoration:underline;text-underline-offset:3px}
+.franja-novedad{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 14px;padding:12px 20px;background:var(--aguamarina);color:var(--turquesa-prof);text-decoration:none;font-size:16px;line-height:1.35;text-align:center;border-bottom:1px solid #b9ddd6}
+.franja-novedad .tag{background:var(--blanco);color:var(--turquesa-prof);border:2px solid var(--turquesa);font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+.franja-novedad .ir{font-weight:700;color:var(--turquesa-prof);text-decoration:underline;text-underline-offset:3px}
+.anuncio-evento{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 18px;padding:16px 20px;background:var(--amarillo);color:var(--texto);text-decoration:none;text-align:center;border-bottom:3px solid var(--dorado)}
+.anuncio-evento .ae-emoji{font-size:30px;line-height:1}
+.anuncio-evento .ae-tag{background:var(--turquesa-prof);color:var(--blanco);font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.anuncio-evento .ae-titulo{font-family:var(--f-titulo);font-weight:700;font-size:clamp(26px,3.2vw,36px);line-height:1.1;color:var(--turquesa-prof)}
+.anuncio-evento .ae-datos{font-size:16px;font-weight:700}
+.anuncio-evento .ae-ir{font-weight:700;color:var(--turquesa-prof);text-decoration:underline;text-underline-offset:3px}
+.exp-destacada.evento-destacado{background:#FDF6DC;border-left-color:var(--dorado);margin-bottom:20px}
+.exp-destacada.evento-destacado .novedad{background:var(--turquesa-prof);color:var(--blanco)}
+.exp-destacada.evento-destacado h4{font-family:var(--f-titulo);font-size:20px;margin:6px 0 0;color:var(--turquesa-prof)}
+.exp-destacada.evento-destacado .que-hacer{display:block}
+.exp-destacada.evento-destacado .que-hacer li{background:none;border-radius:0;padding:2px 0;font-size:16px;font-weight:500;color:var(--texto)}
 .exp-destacada{scroll-margin-top:90px;box-shadow:0 10px 30px rgba(19,75,71,.12)}
 .exp-destacada .novedad{align-self:flex-start;background:var(--dorado);color:var(--texto);font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:5px 12px;border-radius:999px}
 .exp-destacada .btn{align-self:flex-start;margin-top:4px}
@@ -356,8 +367,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <main id="inicio">
 
-  <!-- NOVEDAD arriba de todo: Stretching flow en la naturaleza -->
-  <a class="franja-novedad" href="#stretching-naturaleza"><span class="tag">Novedad</span><span class="txt"><strong>Stretching flow en la naturaleza</strong> · Sábados 9 h · Velódromo de Lanús Este · Desde enero · Clases de 1&nbsp;h&nbsp;30</span><span class="ir">Quiero sumarme →</span></a>
+  <!-- NOVEDAD arriba de todo: Enero a puro movimiento (Stretching en la naturaleza) -->
+  <!-- ANUNCIO EVENTO: Cuerpo y Encuentro (sábado 5 o 12 de diciembre 2026, fecha en votación). Sacar cuando pase el evento. -->
+  <a class="anuncio-evento" href="#cuerpo-y-encuentro"><span class="ae-emoji" aria-hidden="true">📣</span><span class="ae-tag">Evento especial</span><span class="ae-titulo">🌿 Cuerpo y Encuentro 🌿</span><span class="ae-datos">Cierre de año en movimiento · Sábado 5 o 12 de diciembre (fecha a confirmar) · 18 h · Velódromo de Lanús</span><span class="ae-ir">Quiero saber más →</span></a>
+  <a class="franja-novedad" href="#stretching-naturaleza"><span class="tag">☀️ Enero a puro movimiento</span><span class="txt"><strong>Stretching en la naturaleza</strong> · Sábados 9 h · Velódromo de Lanús · Para todas las edades</span><span class="ir">Anotate y armamos el grupo →</span></a>
 
   <!-- ============ 1. PORTADA ============ -->
   <section class="portada">
@@ -369,7 +382,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <a class="btn" href="#clases">Conocé mis clases</a>
           <a class="btn btn-borde" href="#propuestas">Descubrí mis propuestas</a>
         </div>
-        <a class="aviso-novedad" href="#stretching-naturaleza"><span>Novedad</span>Stretching flow en la naturaleza · sábados 9 h desde enero</a>
+        <a class="aviso-novedad" href="#stretching-naturaleza"><span>Enero</span>Stretching en la naturaleza · sábados 9 h</a>
       </div>
       <div class="portada-foto">
         <div class="sol" aria-hidden="true"></div>
@@ -667,23 +680,42 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="ceja">Talleres y experiencias</div>
         <h2>Experiencias para conectar, explorar y expandirte</h2>
         <p>Encuentros y propuestas grupales que integran movimiento consciente, yoga, respiración, meditación, autoconocimiento y bienestar integral.</p>
-        <!-- PROPUESTA DESTACADA: Stretching flow en la naturaleza, sábados de enero 2027. Velódromo de Lanús Este (a confirmar), 9 h, 1 h 30. Valores por privado. -->
-        <div class="exp-destacada" id="stretching-naturaleza">
-          <!-- FOTO DEL TALLER "Cuerpo y encuentro": va acá cuando Luciana la suba -->
-          <span class="novedad">Novedad</span>
-          <div class="cuando">Desde enero 2027 · Todos los sábados · 9:00 h</div>
-          <h3>Stretching flow en la naturaleza</h3>
-          <p>Para todas las personas que quieran empezar a moverse: ejercicios de movilidad para sentirte más liviana/o, con menos tensiones y más movimiento en tu cuerpo, en bienestar y sin tanta rigidez. Al aire libre, fresquito, temprano a la mañana, para arrancar el fin de semana con buena onda.</p>
+        <!-- EVENTO: Cuerpo y Encuentro. Fecha en votación (sábado 5 o 12 de diciembre 2026). Sin valor en la página: la info completa la manda Luciana por WhatsApp. -->
+        <div class="exp-destacada evento-destacado" id="cuerpo-y-encuentro">
+          <span class="novedad">📣 Evento especial</span>
+          <div class="cuando">Sábado 5 o sábado 12 de diciembre · 18 h · Fecha a confirmar</div>
+          <h3>🌿 Cuerpo y Encuentro 🌿</h3>
+          <p><strong>Cierre de año en movimiento.</strong> Se termina el año y tengo muchas ganas de que nos encontremos en persona, más allá de las clases, para cerrar este ciclo juntxs, en red, al aire libre.</p>
           <ul>
-            <li>Lugar: Velódromo de Lanús Este (a confirmar)</li>
-            <li>Clases de 1 h 30</li>
-            <li>Comienzan en enero</li>
-            <li>No hace falta experiencia previa</li>
-            <li>Traé tu mat o una mantita</li>
-            <li>Llegá puntual</li>
+            <li>📍 Velódromo de Lanús</li>
+            <li>🕕 18 h</li>
+            <li>📅 La fecha la elegimos entre todxs</li>
           </ul>
-          <p><strong>¿Querés sumarte?</strong> Escribime por WhatsApp y te sumo al grupo. Los valores te los paso por privado.</p>
-          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20sumarme%20a%20Stretching%20flow%20en%20la%20naturaleza%20%28s%C3%A1bados%209%20h%2C%20Vel%C3%B3dromo%20de%20Lan%C3%BAs%2C%20desde%20enero%29.%20%C2%BFMe%20pas%C3%A1s%20info%20y%20valores%3F">Quiero sumarme · Escribime por WhatsApp</a>
+          <h4>¿Qué vamos a hacer?</h4>
+          <ul class="que-hacer">
+            <li>🧘‍♀️ Una hora de movimiento consciente, con la respiración como meditación activa</li>
+            <li>🤸‍♀️ Movilidad y estiramientos suaves, y después bajamos a la tierra para trabajar elongación y flexibilidad</li>
+            <li>🕊️ Cerramos con una meditación grupal</li>
+          </ul>
+          <p>Y después… ¡a ranchar! 🧉🍉 Una juntada libre, sin horario: traé tu mate, tereré, algo fresquito o una comidita rica. Si tenés un parlantito, ¡bienvenido! 🎶<br>🎁 Voy a llevar oráculos para que saques tu cartita para el nuevo comienzo.</p>
+          <p><strong>Qué traer:</strong> mat o lona, ropa cómoda, agua y ganas de encontrarnos 💚</p>
+          <p><strong>✍️ Reservá tu lugar escribiéndome por WhatsApp</strong> y te paso toda la info.</p>
+          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20reservar%20mi%20lugar%20en%20Cuerpo%20y%20Encuentro%20%F0%9F%8C%BF.%20%C2%BFMe%20pas%C3%A1s%20la%20info%3F">Quiero reservar mi lugar · WhatsApp</a>
+        </div>
+        <!-- PROPUESTA DESTACADA: Enero a puro movimiento. Stretching en la naturaleza, sábados de enero 2027, 9 h, Velódromo de Lanús, todas las edades. Valores por privado. -->
+        <div class="exp-destacada" id="stretching-naturaleza">
+          <span class="novedad">☀️ Enero a puro movimiento</span>
+          <div class="cuando">Sábados de enero · 9 h · Velódromo de Lanús</div>
+          <h3>Stretching en la naturaleza</h3>
+          <p>Arrancá el año moviéndote al aire libre: movilidad y estiramientos para soltar tensiones y sentirte más liviana/o.</p>
+          <ul>
+            <li>Para todas las edades</li>
+            <li>Sin experiencia previa</li>
+            <li>Clases de 1 h 30</li>
+            <li>Traé tu mat o una mantita</li>
+          </ul>
+          <p><strong>Anotate por WhatsApp</strong> y te sumo al grupo.</p>
+          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20anotarme%20en%20Stretching%20en%20la%20naturaleza%20%28s%C3%A1bados%20de%20enero%2C%209%20h%2C%20Vel%C3%B3dromo%20de%20Lan%C3%BAs%29.">Quiero anotarme</a>
         </div>
         <div class="exp-grid">
           <div><strong>Talleres de movimiento</strong><span>Fechas a confirmar</span></div>
