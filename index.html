@@ -71,6 +71,11 @@ section{padding-block:88px}
 .btn-borde{background:transparent;color:var(--turquesa-osc)}
 .btn-borde:hover{background:var(--aguamarina);color:var(--turquesa-prof);border-color:var(--turquesa-osc)}
 .btn-wa svg{width:22px;height:22px;flex:none}
+.prox-eventos{display:flex;flex-direction:column;gap:8px;margin:6px 0 4px}
+.prox-eventos .pe-titulo{font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--turquesa-prof)}
+.prox-eventos a{display:block;background:var(--blanco);border:1px solid var(--beige-osc);border-left:4px solid var(--dorado);border-radius:12px;padding:10px 14px;font-size:15px;line-height:1.35;color:var(--texto);text-decoration:none}
+.prox-eventos a:last-child{border-left-color:var(--turquesa)}
+.prox-eventos a:hover{border-color:var(--turquesa)}
 .link-flecha{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;text-decoration:none;color:var(--turquesa-osc)}
 .link-flecha::after{content:"→";transition:transform .2s}
 .link-flecha:hover::after{transform:translateX(4px)}
@@ -460,6 +465,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
             <div class="num">04 · Talleres y experiencias</div>
             <h3>Experiencias para conectar, explorar y expandirte</h3>
             <p>Encuentros grupales de movimiento consciente, yoga, respiración, meditación y bienestar integral.</p>
+            <!-- PRÓXIMOS EVENTOS: links a los recuadros de Talleres y experiencias -->
+            <div class="prox-eventos">
+              <span class="pe-titulo">Próximos eventos en la naturaleza</span>
+              <a href="#cuerpo-y-encuentro">📣 <strong>Cuerpo y Encuentro</strong> · Sábado 5 o 12 de diciembre, 18 h</a>
+              <a href="#stretching-naturaleza">☀️ <strong>Enero a puro movimiento</strong> · Sábados 9 h</a>
+            </div>
             <a class="link-flecha" href="#experiencias">Ver experiencias</a>
           </div>
         </article>
