@@ -169,7 +169,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .a-yoga{--c:#6E9E5F;--suave:var(--verde)}
 .a-entreno{--c:var(--dorado);--suave:#FBF1CB}
 .a-online{--c:#C2547E;--suave:#FBE3EC}
-.dias{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.a-natura{--c:#6E9E5F;--suave:var(--verde)}
+.a-natura .lugar .grab{color:#4A7A3D}
+.dias{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
 .dia h3 small{font-size:14px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;opacity:.85;margin-left:6px}
 .clase .lugar .grab{display:block;font-size:13px;font-weight:600;color:#9C3D63}
 
@@ -423,7 +425,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           </ul>
           <div class="dos-btn"><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20sumarme%20a%20Cuerpo%20en%20Movimiento%2C%20la%20clase%20online%20de%20los%20viernes%20a%20las%2010.">Quiero sumarme</a><a class="btn btn-borde" href="valores/#online">Ver valores</a></div>
         </div>
-        <!-- Sábados en la naturaleza: 9:30, 1 h 15, Velódromo de Lanús, desde enero 2027 -->
+        <!-- Sábados en la naturaleza: 9:30, aprox. 1 h 30, Velódromo de Lanús, desde enero 2027 -->
         <div class="exp-destacada" id="stretching-naturaleza">
           <span class="novedad">Novedad · Al aire libre</span>
           <div class="cuando">Sábados · 9:30 · Desde enero · Velódromo de Lanús</div>
@@ -432,7 +434,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <ul>
             <li>Para todas las edades</li>
             <li>Sin experiencia previa</li>
-            <li>Clases de 1 h 15</li>
+            <li>Clases de aprox. 1 h 30</li>
             <li>Traé tu mat o una mantita</li>
           </ul>
           <p>📍 Velódromo de Lanús, entrada por Purita y Salta.</p>
@@ -537,25 +539,24 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
       <div class="leyenda" aria-hidden="true">
         <span class="a-stretch"><i></i>Stretching (activo, integral y flow)</span>
-        <span class="a-yoga"><i></i>Yoga integral</span>
         <span class="a-entreno"><i></i>Flexibilidad y movilidad activa</span>
         <span class="a-online"><i></i>Cuerpo en Movimiento (online)</span>
+        <span class="a-natura"><i></i>Sábados en la naturaleza</span>
       </div>
 
       <!-- ===== HORARIOS: para cambiar un horario, editá solo el texto de cada día =====
-           Colores: a-stretch = Stretching, a-yoga = Yoga integral, a-entreno = Flexibilidad y movilidad activa, a-online = Cuerpo en Movimiento online -->
+           Colores: a-stretch = Stretching, a-entreno = Flexibilidad y movilidad activa, a-online = Cuerpo en Movimiento online, a-natura = Sábados en la naturaleza -->
       <div class="dias">
         <div class="dia">
           <h3>Lunes</h3>
           <ul>
-            <li class="clase a-stretch"><span class="hora">10:00</span><span class="act"><i></i>Stretching integral</span><span class="lugar"><a href="https://www.instagram.com/espacio_inyo/">INYO</a></span></li>
-            <li class="clase a-yoga"><span class="hora">18:00</span><span class="act"><i></i>Yoga integral</span><span class="lugar"><a href="https://www.instagram.com/espacio_inyo/">INYO</a></span></li>
             <li class="clase a-stretch"><span class="hora">19:30<small>a 21:00</small></span><span class="act"><i></i>Stretching activo</span><span class="lugar"><a href="https://www.instagram.com/opusveinte/">Opus 20</a></span></li>
           </ul>
         </div>
         <div class="dia">
           <h3>Martes</h3>
           <ul>
+            <li class="clase a-stretch"><span class="hora">10:00</span><span class="act"><i></i>Stretching integral</span><span class="lugar"><a href="https://www.instagram.com/espacio_inyo/">INYO</a></span></li>
             <li class="clase a-entreno"><span class="hora">14:00</span><span class="act"><i></i>Flexibilidad y movilidad activa</span><span class="lugar"><a href="https://www.instagram.com/espacio_inyo/">INYO</a></span></li>
             <li class="clase a-stretch"><span class="hora">18:00</span><span class="act"><i></i>Stretching flow</span><span class="lugar"><a href="https://www.instagram.com/worldanceroomar/">Worldance</a></span></li>
           </ul>
@@ -564,7 +565,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <h3>Miércoles</h3>
           <ul>
             <li class="clase a-stretch"><span class="hora">12:00</span><span class="act"><i></i>Stretching activo</span><span class="lugar"><a href="https://www.instagram.com/bunker_musculargym/">Bunker Gym</a></span></li>
-            <li class="clase a-yoga"><span class="hora">18:00</span><span class="act"><i></i>Yoga integral</span><span class="lugar"><a href="https://www.instagram.com/espacio_inyo/">INYO</a></span></li>
             <li class="clase a-stretch"><span class="hora">19:30<small>a 21:00</small></span><span class="act"><i></i>Stretching activo</span><span class="lugar"><a href="https://www.instagram.com/opusveinte/">Opus 20</a></span></li>
           </ul>
         </div>
@@ -582,9 +582,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
             <li class="clase a-online"><span class="hora">10:00</span><span class="act"><i></i>Cuerpo en Movimiento</span><span class="lugar"><a href="#movimiento-online">Online, desde tu casa</a><span class="grab">Queda grabada</span></span></li>
           </ul>
         </div>
+        <div class="dia">
+          <h3>Sábado <small>Al aire libre</small></h3>
+          <ul>
+            <li class="clase a-natura"><span class="hora">9:30</span><span class="act"><i></i>Clase en la naturaleza</span><span class="lugar"><a href="#stretching-naturaleza">Velódromo de Lanús</a><span class="grab">Aprox. 1 h 30 · desde enero</span></span></li>
+          </ul>
+        </div>
       </div>
       <!-- ===== FIN HORARIOS ===== -->
-      <p class="dias-nota">De lunes a jueves son clases grupales y presenciales en Lanús (tocá el nombre del lugar para ver su Instagram). Los viernes, la clase es online.</p>
+      <p class="dias-nota">De lunes a jueves son clases grupales y presenciales en Lanús (tocá el nombre del lugar para ver su Instagram). Los viernes, la clase es online. Los sábados, al aire libre en el Velódromo de Lanús.</p>
 
 
       <div class="clases-extra">
