@@ -73,6 +73,8 @@ section{padding-block:88px}
 .btn-borde:hover{background:var(--aguamarina);color:var(--turquesa-prof);border-color:var(--turquesa-osc)}
 .novedades{background:var(--beige)}
 .nov-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;align-items:start}
+.sub-modal{font-size:17px;color:var(--texto)}
+.akashicos{margin-top:4px}
 .dos-btn{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .btn-wa svg{width:22px;height:22px;flex:none}
 .prox-eventos{display:flex;flex-direction:column;gap:8px;margin:6px 0 4px}
@@ -375,7 +377,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     </a>
     <nav class="menu" aria-label="Menú principal">
       <a class="lnk" href="#propuestas">Propuestas</a>
-      <a class="lnk" href="#clases">Clases y horarios</a>
+      <a class="lnk" href="#clases">Clases grupales</a>
       <a class="lnk" href="#sobre-mi">Sobre mí</a>
       <a class="lnk" href="#testimonios">Testimonios</a>
       <a class="lnk" href="#contacto">Contacto</a>
@@ -477,14 +479,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <img src="images/foto-clases.jpg" alt="Luciana estirándose con los brazos en alto" width="840" height="1050" loading="lazy">
         </div>
         <div class="cuerpo">
-          <div class="num">01 · Clases y movimiento</div>
-          <h3>Encontrá tu forma de moverte</h3>
+          <div class="num">01 · Clases grupales</div>
+          <h3>Encontrá tu forma de moverte, en grupo</h3>
           <p>Clases para desarrollar flexibilidad, movilidad, fuerza, equilibrio y conciencia corporal.</p>
           <div class="etiquetas">
             <span>Yoga integral</span><span>Yoga flow</span><span>Stretching</span><span>Flexibilidad y movilidad activa</span><span>Movilidad consciente</span><span>Gimnasia postural</span>
           </div>
-          <p class="modalidades">Clases grupales presenciales en Lanús. Cuerpo en Movimiento, online los viernes 10 h (queda grabada). Y los sábados 9:30, al aire libre en el Velódromo de Lanús.</p>
-          <div class="dos-btn"><a class="btn" href="#clases">Ver clases y horarios</a><a class="btn btn-borde" href="valores/#clase-online">Ver la clase online y el Velódromo</a></div>
+          <p class="modalidades"><strong>Presenciales:</strong> de lunes a jueves en espacios de Lanús, y los sábados 9:30 al aire libre en el Velódromo. <strong>Online:</strong> Cuerpo en Movimiento, los viernes 10 h (queda grabada).</p>
+          <div class="dos-btn"><a class="btn" href="#clases">Ver días y horarios</a><a class="btn btn-borde" href="valores/#clase-online">Ver la clase online y el Velódromo</a></div>
         </div>
       </article>
 
@@ -496,8 +498,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <div class="cuerpo">
             <div class="num">02 · Clases personalizadas</div>
             <h3>Un espacio diseñado para vos</h3>
-            <p>Clases individuales adaptadas a tus objetivos, necesidades y posibilidades corporales. Presencial en mi espacio de Lanús, individual o en dúo.</p>
+            <p>Clases adaptadas a tus objetivos, necesidades y posibilidades corporales. Individuales, o semi-personalizadas en dúo, para 2 personas. Presencial en mi espacio de Lanús. Días y horarios a convenir conmigo.</p>
             <a class="link-flecha" href="#personalizadas">Conocé las clases personalizadas</a>
+            <a class="link-flecha" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20agendar%20una%20clase%20personalizada">Quiero agendar mi clase</a>
             <a class="link-flecha" href="valores/#lanus">Ver valores</a>
           </div>
         </article>
@@ -506,11 +509,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
             <img src="images/foto-coaching.jpg" alt="Luciana sonriendo en un balcón con montañas de fondo" width="840" height="1050" loading="lazy" style="object-position:50% 30%">
           </div>
           <div class="cuerpo">
-            <div class="num">03 · Coaching y transformación</div>
+            <div class="num">03 · Coaching y procesos de transformación</div>
             <h3>Transformá tu manera de mirarte y habitar tu vida</h3>
-            <p>Acompañamiento individual y grupal desde el coaching ontológico, corporal y deportivo.</p>
+            <p>Sesiones de coaching ontológico, corporal y deportivo, y sesiones e iniciaciones de registros akáshicos. Online, individuales y grupales.</p>
             <a class="link-flecha" href="#coaching">Conocé el acompañamiento</a>
-            <a class="link-flecha" href="valores/#coaching">Ver valores de coaching</a>
+            <a class="link-flecha" href="valores/#coaching">Ver valores</a>
           </div>
         </article>
         <article class="prop p-beige">
@@ -519,7 +522,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
             <img src="images/foto-experiencias-card.jpg" alt="Luciana meditando frente a un tapiz de Ganesha" width="840" height="1050" loading="lazy" style="object-position:50% 35%">
           </div>
           <div class="cuerpo">
-            <div class="num">04 · Talleres y experiencias</div>
+            <div class="num">04 · Eventos presenciales y online</div>
             <h3>Experiencias para conectar, explorar y expandirte</h3>
             <p>Encuentros grupales de movimiento consciente, yoga, respiración, meditación y bienestar integral.</p>
             <!-- PRÓXIMOS EVENTOS: links a los recuadros de Talleres y experiencias -->
@@ -527,7 +530,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
               <span class="pe-titulo">Próximamente</span>
               <a href="#cuerpo-y-encuentro">🌿 <strong>Cuerpo y Encuentro</strong> · Taller de 2 h · Enero o febrero</a>
             </div>
-            <a class="link-flecha" href="#experiencias">Ver experiencias</a>
+            <a class="link-flecha" href="#experiencias">Ver eventos</a>
           </div>
         </article>
       </div>
@@ -539,8 +542,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     <div class="wrap">
       <div class="clases-cabecera">
       <div class="titulo-sec">
-        <div class="ceja">Clases grupales en Lanús y online</div>
-        <h2>Clases y horarios</h2>
+        <div class="ceja">01 · Clases grupales</div>
+        <h2>Clases grupales: días y horarios</h2>
+        <p class="sub-modal"><strong>Presenciales</strong> en espacios de Lanús y al aire libre · <strong>Online</strong>, la única opción grupal online: viernes 10 h.</p>
         <p>Elegí la actividad y el día que mejor te quedan. Escribime para consultar disponibilidad y reservar tu lugar.</p>
       </div>
       <!-- FOTO: images/foto-clases-horarios.jpg (Luciana en torsión, recortada sobre fondo de marca) -->
@@ -653,7 +657,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <img src="images/foto-personalizadas.jpg" alt="Collage de Luciana practicando stretching y flexibilidad con bloques" width="960" height="1200" loading="lazy">
       </div>
       <div class="texto">
-        <div class="ceja">Clases personalizadas · Presencial en mi espacio de Lanús, individual o en dúo</div>
+        <div class="ceja">02 · Clases personalizadas · Individual o en dúo</div>
         <h2>Un espacio diseñado para vos</h2>
         <p>Clases individuales adaptadas a tus objetivos, necesidades y posibilidades corporales. Integro herramientas de stretching, flexibilidad activa, yoga, movilidad, gimnasia postural y respiración consciente.</p>
         <p><strong>Ideal si querés:</strong></p>
@@ -669,9 +673,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <ol class="pasos">
           <li>Me escribís por WhatsApp.</li>
           <li>Completás un formulario online con tus datos antes de arrancar.</li>
-          <li>Elegís clase individual o un pack personalizado, con promociones. <a href="valores/#lanus">Mirá los valores</a>.</li>
+          <li>Elegís clase individual o semi-personalizada en dúo (para 2 personas), suelta o en pack. Los días y horarios los acordamos juntos. <a href="valores/#lanus">Mirá los valores</a>.</li>
         </ol>
-        <div class="dos-btn"><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20consultar%20por%20clases%20personalizadas">Consultar clases personalizadas</a><a class="btn btn-borde" href="valores/#lanus">Ver valores</a></div>
+        <div class="dos-btn"><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20agendar%20una%20clase%20personalizada">Quiero agendar mi clase</a><a class="btn btn-borde" href="valores/#lanus">Ver valores</a></div>
       </div>
 
       <!-- TESTIMONIOS (clases personalizadas): textuales, copiados por Luciana (nov 2026) -->
@@ -703,7 +707,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <img src="images/foto-coaching.jpg" alt="Luciana sonriendo en un balcón con montañas de fondo" width="840" height="1050" loading="lazy" style="object-position:50% 30%">
       </div>
       <div class="texto">
-        <div class="ceja">Coaching transformacional y deportivo</div>
+        <div class="ceja">03 · Coaching y procesos de transformación</div>
         <h2>Transformá tu manera de mirarte y habitar tu vida</h2>
         <p>Procesos de acompañamiento individual y grupal desde el coaching ontológico y corporal. Un espacio para revisar creencias, reconocer emociones, trabajar la confianza, diseñar objetivos y generar nuevas posibilidades de acción.</p>
         <ul class="lista-check">
@@ -727,6 +731,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
             <li>Pack promocional</li>
           </ul>
         </div>
+        <!-- REGISTROS AKÁSHICOS: dentro de procesos de transformación. Sesión 1 a 1 $55.000 (en /valores/#sesion-integral); iniciaciones a convenir -->
+        <div class="coach-dep akashicos" id="registros-akashicos">
+          <h3>Registros akáshicos</h3>
+          <p>Una opción para sumar a tu proceso de coaching, o para hacer por separado.</p>
+          <ul>
+            <li><strong>Sesión de registros akáshicos 1 a 1:</strong> online, con visualización y meditación guiada</li>
+            <li><strong>Iniciación a registros akáshicos:</strong> aprendé a abrir tus propios registros. Individual o grupal, a convenir</li>
+          </ul>
+          <div class="dos-btn"><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20consultar%20por%20registros%20ak%C3%A1shicos">Consultar por WhatsApp</a><a class="btn btn-borde" href="valores/#sesion-integral">Ver valores</a></div>
+        </div>
         <figure class="testi-coach">
           <div class="ceja">Testimonio</div>
           <blockquote>“Te quería agradecer por todo el proceso, me ayudó 100% en lo laboral, que era mi objetivo principal, y a cómo afrontar los días. Estos días que pasaron fueron complicados y saber cómo procesarlos, pasarlos, cómo vivir el trayecto sin correr atrás del objetivo… que sí, el resultado va a llegar, pero en el mientras tanto también quiero vivirlo y disfrutarlo. Agradecerte todo eso, porque estoy muy feliz y aliviada. Y para sumar todo esto, saber que también tengo herramientas para lo personal. Gracias, gracias, gracias 🙏✨”</blockquote>
@@ -746,7 +760,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <img src="images/foto-experiencias.jpg" alt="Luciana guiando una meditación al aire libre, entre plantas" width="840" height="1050" loading="lazy" style="object-position:50% 50%">
       </div>
       <div class="texto">
-        <div class="ceja">Talleres y experiencias</div>
+        <div class="ceja">04 · Eventos presenciales y online</div>
         <h2>Experiencias para conectar, explorar y expandirte</h2>
         <p>Encuentros y propuestas grupales que integran movimiento consciente, yoga, respiración, meditación, autoconocimiento y bienestar integral.</p>
         <!-- TALLER PRÓXIMAMENTE: Cuerpo y Encuentro. Taller de 2 h, enero o febrero 2027, fecha y lugar a confirmar. -->
@@ -760,11 +774,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="exp-grid">
           <div><strong>Talleres de movimiento</strong><span>Fechas a confirmar</span></div>
           <div><strong>Yoga y meditación</strong><span>Encuentros y círculos grupales</span></div>
-          <div><strong>Sanación akáshica</strong><span>Sesión individual con visualización y meditación guiada. Online, Lanús Oeste o a domicilio</span></div>
-          <div><strong>Iniciación akáshica · Nivel I</strong><span>Aprendé a abrir tus propios registros. 4 encuentros de 2 h 30, online</span></div>
           <div><strong>Reiki</strong><span>Consultá modalidades</span></div>
         </div>
-        <div class="dos-btn"><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20enterarme%20de%20los%20pr%C3%B3ximos%20talleres%20y%20experiencias">Quiero enterarme de las próximas fechas</a><a class="btn btn-borde" href="valores/#sesion-integral">Ver sesión integral</a></div>
+        <div class="dos-btn"><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20enterarme%20de%20los%20pr%C3%B3ximos%20eventos">Quiero enterarme de las próximas fechas</a></div>
       </div>
     </div>
   </section>
@@ -904,8 +916,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <nav class="accesos" aria-label="Propuestas">
         <a href="#clases">Clases grupales</a>
         <a href="#personalizadas">Clases personalizadas</a>
-        <a href="#coaching">Coaching</a>
-        <a href="#experiencias">Talleres y experiencias</a>
+        <a href="#coaching">Coaching y transformación</a>
+        <a href="#experiencias">Eventos</a>
         <a href="valores/">Valores 2027</a>
       </nav>
     </div>
