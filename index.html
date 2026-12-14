@@ -189,6 +189,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .clase .act{display:flex;align-items:baseline;gap:8px;font-size:17px;font-weight:700;line-height:1.2}
 .clase .lugar{font-size:15px;color:var(--texto-suave)}
 .clase .lugar a{font-weight:700}
+.metodo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;margin-top:24px;align-items:start}
+@media(max-width:900px){.metodo{grid-template-columns:1fr}}
+.met-texto{background:var(--verde);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.met-texto h3{font-size:clamp(26px,3vw,34px);line-height:1.1}
+.met-texto p{font-size:17px;color:var(--texto)}
+.met-texto .sin-exp{font-weight:700;color:var(--turquesa-prof)}
+.modos{display:flex;flex-direction:column;gap:16px}
+.tipo.t-online{border-top-color:#C2547E}
 .dos-tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px;margin-top:20px}
 .tipo{background:var(--blanco);border-radius:24px;padding:24px 26px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;border-top:6px solid var(--turquesa)}
 .tipo.t-propias{border-top-color:var(--dorado)}
@@ -606,43 +614,38 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         </div>
       </div>
       <!-- ===== FIN HORARIOS ===== -->
-      <!-- DOS TIPOS DE CLASES: en espacios (sin valores en la web) y propias (con botón Ver valores) -->
-      <div class="dos-tipos">
-        <div class="tipo t-espacios">
-          <h3>Lunes a jueves · Clases grupales en espacios de Lanús</h3>
-          <p>Las doy en INYO, Opus 20, Worldance y Bunker Gym (tocá el nombre del lugar para ver su Instagram). Cada espacio maneja sus propios valores, que se actualizan seguido. Escribime y te paso la info del grupo que te interese, o te pongo en contacto directo con el lugar.</p>
-          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20sumarme%20a%20las%20clases%20grupales">Quiero sumarme a las clases grupales</a>
-        </div>
-        <div class="tipo t-propias">
-          <h3>Viernes y sábados · Mis clases</h3>
-          <p>Los viernes, clase de stretching online. Los sábados, clase de stretching en la naturaleza, en el Velódromo de Lanús. Estas las organizo yo, y sus valores están a un toque.</p>
-          <div class="dos-btn"><a class="btn btn-borde" href="valores/#clase-online">Valores stretching online</a><a class="btn btn-borde" href="valores/#velodromo">Valores en la naturaleza</a></div>
-        </div>
-      </div>
-
-
-      <div class="clases-extra">
-        <div class="caja c-verde">
-          <h3>Qué vas a practicar</h3>
-          <p><strong>Clases para que tu cuerpo gane flexibilidad, fuerza y control, y aprenda a moverse con libertad.</strong></p>
+      <!-- MÉTODO + 3 MODALIDADES de las clases grupales de stretching -->
+      <div class="metodo">
+        <div class="met-texto">
+          <h3>Stretching integral: mi forma de trabajar el cuerpo</h3>
+          <p>En cada clase integro herramientas del stretching, la gimnasia postural, el yoga y la danza, y las combino según lo que vayamos trabajando ese día. El propósito es abordar el cuerpo de manera integral y consciente, para que lo que practicás en la clase se traslade a tu vida cotidiana.</p>
           <ul class="lista-check">
-            <li>Movilidad articular</li>
-            <li>Stretching consciente</li>
-            <li>Herramientas del yoga y de la danza</li>
-            <li>Coordinación, disociación y equilibrio</li>
-            <li>Flexibilidad y movilidad activa, con fuerza</li>
+            <li>Más movilidad articular</li>
+            <li>Mayor rango de movimiento</li>
+            <li>Flexibilidad activa, con fuerza</li>
+            <li>Coordinación y equilibrio</li>
+            <li>Control corporal y fuerza</li>
+            <li>Conciencia del cuerpo</li>
           </ul>
-          <p>No se trata solo de estirar: es ganar amplitud de movimiento con control y fuerza, para sentirte más libre en tu cuerpo, adentro y afuera de la clase.</p>
+          <p><strong>Si entrenás o hacés deporte de alto rendimiento,</strong> te ayuda a mejorar la eficiencia de tus movimientos y a sumar energía y vitalidad a tu día a día.</p>
+          <p class="sin-exp">No hace falta experiencia previa.</p>
         </div>
-        <div class="caja c-azul">
-          <h3>Otras propuestas</h3>
-          <p>Yoga flow, movilidad consciente y gimnasia postural. Consultame días y horarios disponibles.</p>
-          <p><strong>Online:</strong> <a href="#movimiento-online">clase de stretching online, viernes 10 h</a>, en vivo y queda grabada. Sábados 9:30 en el <a href="#stretching-naturaleza">Velódromo</a>.</p>
-        </div>
-        <div class="caja c-amarillo">
-          <h3>Para empezar</h3>
-          <p>Escribime por WhatsApp contándome qué clase te interesa y te paso disponibilidad, valores y todo lo que necesitás saber.</p>
-          <p>No hace falta experiencia previa.</p>
+        <div class="modos">
+          <div class="tipo t-espacios">
+            <h3>Stretching en espacios de Lanús</h3>
+            <p>De lunes a jueves en INYO, Opus 20, Worldance y Bunker Gym. Cada espacio maneja sus propios valores: escribime y te paso la info o te pongo en contacto con el lugar.</p>
+            <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20sumarme%20a%20las%20clases%20grupales">Quiero sumarme a las clases grupales</a>
+          </div>
+          <div class="tipo t-online">
+            <h3>Stretching online</h3>
+            <p>Propuesta online: viernes 10 h, en vivo y queda grabada, para hacerla desde tu casa.</p>
+            <a class="btn btn-borde" href="valores/#clase-online">Valores clases online</a>
+          </div>
+          <div class="tipo t-propias">
+            <h3>Stretching en la naturaleza</h3>
+            <p>Sábados 9:30, al aire libre en el Velódromo de Lanús. Aprox. 1 h 30.</p>
+            <a class="btn btn-borde" href="valores/#velodromo">Valores en la naturaleza</a>
+          </div>
         </div>
       </div>
 
