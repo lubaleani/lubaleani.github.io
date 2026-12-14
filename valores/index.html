@@ -60,6 +60,10 @@ td small{color:var(--suave);font-size:14px}
 .volver-fijo:hover{filter:brightness(1.15)}
 nav a.atras{border-color:var(--prof);background:var(--prof);color:#fff}
 footer .w{padding-bottom:90px}
+.solo-bar{display:none}
+body.solo .solo-bar{display:block;background:var(--agua);text-align:center;padding:10px 18px;font-weight:700}
+body.solo nav a:not(.atras){display:none}
+[hidden]{display:none!important}
 footer{background:var(--prof);color:#D4EFEA;font-size:15px}
 footer .w{padding-block:36px;display:grid;gap:8px}
 footer a{color:#fff;font-weight:700}
@@ -73,6 +77,7 @@ footer a{color:#fff;font-weight:700}
   <p>Clases y acompañamientos organizados según dónde los hacemos: presencial en mi espacio de Lanús, online desde donde estés, o al aire libre los sábados en el Velódromo.</p>
 </div></header>
 
+<div class="solo-bar"><a id="ver-todos" href="#">Ver todos los valores</a></div>
 <nav aria-label="Modalidades"><div class="w">
   <a class="atras js-volver" href="../">← Volver</a>
   <a href="#lanus">Presencial en Lanús</a>
@@ -142,7 +147,7 @@ footer a{color:#fff;font-weight:700}
       </table>
     </div>
   </div>
-  <p class="nota" style="margin-top:16px">El coaching no reemplaza una terapia ni la atención de un profesional de la salud.</p>
+  <p class="nota nota-coaching" style="margin-top:16px">El coaching no reemplaza una terapia ni la atención de un profesional de la salud.</p>
   <a class="btn" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20consultar%20por%20tus%20propuestas%20online">Consultar por WhatsApp</a>
 </div></section>
 
@@ -174,6 +179,25 @@ footer a{color:#fff;font-weight:700}
 const atras=e=>{let mismo=false;try{mismo=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(_){}
 if(mismo&&history.length>1){e.preventDefault();history.back()}};
 for(const a of document.querySelectorAll(".js-volver"))a.addEventListener("click",atras);
+}</script>
+<script>{
+const mapa={"clase-online":["online","clase-online","Hola%20Luciana!%20Quiero%20sumarme%20a%20Cuerpo%20en%20Movimiento%2C%20la%20clase%20online%20de%20los%20viernes"],
+"coaching":["online","coaching","Hola%20Luciana!%20Quiero%20consultar%20por%20un%20proceso%20de%20coaching"],
+"sesion-integral":["online","sesion-integral","Hola%20Luciana!%20Quiero%20consultar%20por%20una%20sesi%C3%B3n%20de%20registros%20ak%C3%A1shicos"],
+"lanus":["lanus",null,null],"velodromo":["velodromo",null,null]};
+const secs=[...document.querySelectorAll("section")];
+const btnOnline=document.querySelector("#online .btn");const waOrig=btnOnline.href;
+function mostrar(){
+  const h=location.hash.slice(1);const m=mapa[h];
+  document.body.classList.toggle("solo",!!m);
+  for(const sec of secs){sec.hidden=!!m&&sec.id!==m[0];
+    for(const c of sec.querySelectorAll(".card[id]"))c.hidden=!!(m&&m[1])&&c.id!==m[1];}
+  document.querySelector(".nota-coaching").hidden=!!(m&&m[1])&&m[1]!=="coaching";
+  btnOnline.href=(m&&m[2])?"https://wa.me/5491132820157?text="+m[2]:waOrig;
+  if(m){const t=document.getElementById(m[0]);requestAnimationFrame(()=>t.scrollIntoView())}
+}
+document.getElementById("ver-todos").addEventListener("click",e=>{e.preventDefault();history.replaceState(null,"",location.pathname);mostrar();scrollTo(0,0)});
+addEventListener("hashchange",mostrar);mostrar();
 }</script>
 </body>
 </html>
