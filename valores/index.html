@@ -130,12 +130,23 @@ footer a{color:#fff;font-weight:700}
       </table>
     </div>
     <div class="card" id="coaching">
-      <h3>Procesos de coaching</h3>
-      <p>Sesiones de 1 hora con coach ontológica certificada ICF, especializada en coaching corporal y deportivo. Trabajamos una meta concreta: salir del estancamiento, ordenar ideas y pasar a la acción, bajar la sobrecarga mental o acompañar tu entrenamiento.</p>
+      <h3>Coaching transformacional</h3>
+      <p>Sesiones online de 1 hora con coach ontológica certificada ICF. Trabajamos una meta concreta: salir del estancamiento, ordenar ideas y pasar a la acción o bajar la sobrecarga mental.</p>
       <table>
         <tr><td>Claridad · 1 sesión</td><td><b>$40.000</b></td></tr>
         <tr class="dest"><td>Transforma · 4 semanas, 4 sesiones<br><small>$35.000 por sesión</small></td><td><b>$140.000</b></td></tr>
         <tr class="dest"><td>Transforma Full · 8 semanas, 8 sesiones<br><small>o 2 cuotas de $130.000</small></td><td><b>$250.000</b></td></tr>
+        <tr class="dest"><td>Pack 12 sesiones · 3 meses<br><small>$33.333 por sesión</small></td><td><b>$400.000</b></td></tr>
+      </table>
+    </div>
+    <div class="card" id="coaching-deportivo">
+      <h3>Coaching deportivo</h3>
+      <p>Para deportistas y personas que entrenan y tienen metas en su deporte. Sesiones online de 1 hora.</p>
+      <table>
+        <tr><td>Sesión 1 a 1</td><td><b>$40.000</b></td></tr>
+        <tr class="dest"><td>Pack 4 sesiones<br><small>$35.000 por sesión</small></td><td><b>$140.000</b></td></tr>
+        <tr class="dest"><td>Pack 8 sesiones<br><small>o 2 cuotas de $130.000</small></td><td><b>$250.000</b></td></tr>
+        <tr class="dest"><td>Pack 12 sesiones · 3 meses<br><small>$33.333 por sesión</small></td><td><b>$400.000</b></td></tr>
       </table>
     </div>
     <div class="card" id="sesion-integral">
@@ -182,7 +193,8 @@ for(const a of document.querySelectorAll(".js-volver"))a.addEventListener("click
 }</script>
 <script>{
 const mapa={"clase-online":["online","clase-online","Hola%20Luciana!%20Quiero%20sumarme%20a%20la%20clase%20de%20stretching%20online%20de%20los%20viernes"],
-"coaching":["online","coaching","Hola%20Luciana!%20Quiero%20consultar%20por%20un%20proceso%20de%20coaching"],
+"coaching":["online","coaching","Hola%20Luciana!%20Quiero%20consultar%20por%20un%20proceso%20de%20coaching%20transformacional"],
+"coaching-deportivo":["online","coaching-deportivo","Hola%20Luciana!%20Quiero%20consultar%20por%20un%20proceso%20de%20coaching%20deportivo"],
 "sesion-integral":["online","sesion-integral","Hola%20Luciana!%20Quiero%20consultar%20por%20una%20sesi%C3%B3n%20de%20registros%20ak%C3%A1shicos"],
 "lanus":["lanus",null,null],"velodromo":["velodromo",null,null]};
 const secs=[...document.querySelectorAll("section")];
@@ -192,7 +204,7 @@ function mostrar(){
   document.body.classList.toggle("solo",!!m);
   for(const sec of secs){sec.hidden=!!m&&sec.id!==m[0];
     for(const c of sec.querySelectorAll(".card[id]"))c.hidden=!!(m&&m[1])&&c.id!==m[1];}
-  document.querySelector(".nota-coaching").hidden=!!(m&&m[1])&&m[1]!=="coaching";
+  document.querySelector(".nota-coaching").hidden=!!(m&&m[1])&&!m[1].startsWith("coaching");
   btnOnline.href=(m&&m[2])?"https://wa.me/5491132820157?text="+m[2]:waOrig;
   if(m){const t=document.getElementById(m[0]);requestAnimationFrame(()=>t.scrollIntoView())}
 }
