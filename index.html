@@ -71,6 +71,8 @@ section{padding-block:88px}
 .btn:hover{background:var(--turquesa-prof);border-color:var(--turquesa-prof);color:var(--blanco)}
 .btn-borde{background:transparent;color:var(--turquesa-osc)}
 .btn-borde:hover{background:var(--aguamarina);color:var(--turquesa-prof);border-color:var(--turquesa-osc)}
+.novedades{background:var(--beige)}
+.nov-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;align-items:start}
 .dos-btn{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .btn-wa svg{width:22px;height:22px;flex:none}
 .prox-eventos{display:flex;flex-direction:column;gap:8px;margin:6px 0 4px}
@@ -366,7 +368,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <a class="lnk" href="#clases">Clases y horarios</a>
       <a class="lnk" href="#sobre-mi">Sobre mí</a>
       <a class="lnk" href="#testimonios">Testimonios</a>
-      <a class="lnk" href="valores/">Valores</a>
       <a class="lnk" href="#contacto">Contacto</a>
       <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20hacerte%20una%20consulta">Escribime por WhatsApp</a>
     </nav>
@@ -375,8 +376,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <main id="inicio">
 
-  <!-- NOVEDAD arriba de todo: Enero a puro movimiento (Stretching en la naturaleza) -->
-  <a class="franja-novedad" href="#stretching-naturaleza"><span class="tag">☀️ Enero a puro movimiento</span><span class="txt"><strong>Stretching en la naturaleza</strong> · Sábados 9:30 · Velódromo de Lanús · Para todas las edades</span><span class="ir">Anotate y armamos el grupo →</span></a>
+  <!-- NOVEDADES arriba de todo: Cuerpo en Movimiento (viernes online) y sábados en la naturaleza -->
+  <a class="franja-novedad" href="#novedades"><span class="tag">Novedades</span><span class="txt"><strong>Cuerpo en Movimiento</strong> · online, viernes 10 h · y <strong>sábados 9:30</strong> en la naturaleza, Velódromo de Lanús</span><span class="ir">Conocé más →</span></a>
 
   <!-- ============ 1. PORTADA ============ -->
   <section class="portada">
@@ -388,13 +389,54 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <a class="btn" href="#clases">Conocé mis clases</a>
           <a class="btn btn-borde" href="#propuestas">Descubrí mis propuestas</a>
         </div>
-        <a class="aviso-novedad" href="#stretching-naturaleza"><span>Enero</span>Stretching en la naturaleza · sábados 9:30</a>
+        <a class="aviso-novedad" href="#novedades"><span>Nuevo</span>Viernes online y sábados en la naturaleza</a>
       </div>
       <div class="portada-foto">
         <div class="sol" aria-hidden="true"></div>
         <div class="marco">
           <!-- FOTO: reemplazar images/foto-portada.jpg (vertical, 4:5) -->
           <img src="images/foto-portada.jpg" alt="Luciana Baleani en postura de cobra sobre un mat fucsia, sonriendo" width="1200" height="960" fetchpriority="high">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NOVEDADES: lo primero que se ve después de la portada ============ -->
+  <section id="novedades" class="novedades">
+    <div class="wrap">
+      <div class="titulo-sec">
+        <div class="ceja">Novedades</div>
+        <h2>Ahora, clases los viernes online y los sábados en la naturaleza</h2>
+      </div>
+      <div class="nov-grid">
+        <!-- Cuerpo en Movimiento: online, viernes 10 h, en vivo y queda grabada -->
+        <div class="exp-destacada online-destacada" id="movimiento-online">
+          <span class="novedad">Novedad · Online</span>
+          <div class="cuando">Todos los viernes · 10 h · Online</div>
+          <h3>Cuerpo en Movimiento</h3>
+          <p>Una clase que integra herramientas del coaching corporal, la danza, el yoga, el stretching y ejercicios somáticos, para el cuerpo, la mente y el alma.</p>
+          <p>Es para vos si tenés ganas de empezar a moverte de maneras diferentes, si no tenés tiempo o preferís no ir a un lugar presencial y querés practicar en la intimidad de tu casa. Te llevás herramientas para potenciar la etapa de vida que estás transitando, técnicas de autocuidado y movimientos que mueven la energía a niveles más sutiles y que impactan en tu forma de estar siendo en el cuerpo.</p>
+          <ul>
+            <li>Desde tu casa</li>
+            <li>Queda grabada: hacela cuando puedas</li>
+            <li>No hace falta experiencia previa</li>
+          </ul>
+          <div class="dos-btn"><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20sumarme%20a%20Cuerpo%20en%20Movimiento%2C%20la%20clase%20online%20de%20los%20viernes%20a%20las%2010.">Quiero sumarme</a><a class="btn btn-borde" href="valores/#online">Ver valores</a></div>
+        </div>
+        <!-- Sábados en la naturaleza: 9:30, 1 h 15, Velódromo de Lanús, desde enero 2027 -->
+        <div class="exp-destacada" id="stretching-naturaleza">
+          <span class="novedad">Novedad · Al aire libre</span>
+          <div class="cuando">Sábados · 9:30 · Desde enero · Velódromo de Lanús</div>
+          <h3>Sábados en la naturaleza</h3>
+          <p>Una clase al aire libre que fusiona movimiento consciente, yoga, estiramientos, stretching y gimnasia postural, con cierre de relajación, respiración y meditación.</p>
+          <ul>
+            <li>Para todas las edades</li>
+            <li>Sin experiencia previa</li>
+            <li>Clases de 1 h 15</li>
+            <li>Traé tu mat o una mantita</li>
+          </ul>
+          <p>📍 Velódromo de Lanús, entrada por Purita y Salta.</p>
+          <div class="dos-btn"><a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20sumarme%20a%20las%20clases%20de%20los%20s%C3%A1bados%20a%20las%209%3A30%20en%20el%20Vel%C3%B3dromo%20de%20Lan%C3%BAs.">Quiero anotarme</a><a class="btn btn-borde" href="valores/#velodromo">Ver valores</a></div>
         </div>
       </div>
     </div>
@@ -429,7 +471,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
           <div class="etiquetas">
             <span>Yoga integral</span><span>Yoga flow</span><span>Stretching</span><span>Flexibilidad y movilidad activa</span><span>Movilidad consciente</span><span>Gimnasia postural</span>
           </div>
-          <p class="modalidades">Clases grupales presenciales en Lanús. Clase online en vivo los viernes 10 h. Y los sábados 9:30, al aire libre en el Velódromo de Lanús.</p>
+          <p class="modalidades">Clases grupales presenciales en Lanús. Cuerpo en Movimiento, online los viernes 10 h (queda grabada). Y los sábados 9:30, al aire libre en el Velódromo de Lanús.</p>
           <div class="dos-btn"><a class="btn" href="#clases">Ver clases y horarios</a><a class="btn btn-borde" href="valores/#online">Ver la clase online y el Velódromo</a></div>
         </div>
       </article>
@@ -470,8 +512,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
             <p>Encuentros grupales de movimiento consciente, yoga, respiración, meditación y bienestar integral.</p>
             <!-- PRÓXIMOS EVENTOS: links a los recuadros de Talleres y experiencias -->
             <div class="prox-eventos">
-              <span class="pe-titulo">Próximos eventos en la naturaleza</span>
-              <a href="#stretching-naturaleza">☀️ <strong>Enero a puro movimiento</strong> · Sábados 9:30</a>
+              <span class="pe-titulo">Próximamente</span>
+              <a href="#cuerpo-y-encuentro">🌿 <strong>Cuerpo y Encuentro</strong> · Taller de 2 h · Enero o febrero</a>
             </div>
             <a class="link-flecha" href="#experiencias">Ver experiencias</a>
           </div>
@@ -497,11 +539,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <span class="a-stretch"><i></i>Stretching (activo, integral y flow)</span>
         <span class="a-yoga"><i></i>Yoga integral</span>
         <span class="a-entreno"><i></i>Flexibilidad y movilidad activa</span>
-        <span class="a-online"><i></i>Movimiento consciente online</span>
+        <span class="a-online"><i></i>Cuerpo en Movimiento (online)</span>
       </div>
 
       <!-- ===== HORARIOS: para cambiar un horario, editá solo el texto de cada día =====
-           Colores: a-stretch = Stretching, a-yoga = Yoga integral, a-entreno = Flexibilidad y movilidad activa, a-online = Movimiento consciente online -->
+           Colores: a-stretch = Stretching, a-yoga = Yoga integral, a-entreno = Flexibilidad y movilidad activa, a-online = Cuerpo en Movimiento online -->
       <div class="dias">
         <div class="dia">
           <h3>Lunes</h3>
@@ -537,26 +579,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="dia">
           <h3>Viernes <small>Online</small></h3>
           <ul>
-            <li class="clase a-online"><span class="hora">10:00</span><span class="act"><i></i>Movimiento consciente</span><span class="lugar"><a href="#movimiento-online">Online, desde tu casa</a><span class="grab">Queda grabada</span></span></li>
+            <li class="clase a-online"><span class="hora">10:00</span><span class="act"><i></i>Cuerpo en Movimiento</span><span class="lugar"><a href="#movimiento-online">Online, desde tu casa</a><span class="grab">Queda grabada</span></span></li>
           </ul>
         </div>
       </div>
       <!-- ===== FIN HORARIOS ===== -->
       <p class="dias-nota">De lunes a jueves son clases grupales y presenciales en Lanús (tocá el nombre del lugar para ver su Instagram). Los viernes, la clase es online.</p>
 
-      <!-- PROPUESTA DESTACADA: Movimiento consciente online, viernes 10 h, queda grabada -->
-      <div class="exp-destacada online-destacada" id="movimiento-online">
-        <span class="novedad">Novedad · Online</span>
-        <div class="cuando">Todos los viernes · 10:00 h · Online</div>
-        <h3>Movimiento consciente online</h3>
-        <p>Sesiones de movimiento consciente para cualquier persona que quiera empezar a moverse. Si no tenés tiempo o no podés llegar a una clase presencial, podés hacerla desde tu casa. Y como las clases quedan grabadas, también las podés hacer cuando quieras.</p>
-        <ul>
-          <li>Desde tu casa</li>
-          <li>Queda grabada: hacela cuando puedas</li>
-          <li>No hace falta experiencia previa</li>
-        </ul>
-        <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20sumarme%20a%20las%20sesiones%20de%20movimiento%20consciente%20online%20de%20los%20viernes%20a%20las%2010.%20%C2%BFC%C3%B3mo%20me%20anoto%3F">Quiero sumarme · Escribime por WhatsApp</a>
-      </div>
 
       <div class="clases-extra">
         <div class="caja c-verde">
@@ -569,7 +598,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="caja c-azul">
           <h3>Otras propuestas</h3>
           <p>Yoga flow, movilidad consciente y gimnasia postural. Consultame días y horarios disponibles.</p>
-          <p><strong>Online:</strong> <a href="#movimiento-online">viernes 10 h, en vivo</a>. Sábados 9:30 en el <a href="#stretching-naturaleza">Velódromo</a>.</p>
+          <p><strong>Online:</strong> <a href="#movimiento-online">Cuerpo en Movimiento, viernes 10 h</a>, en vivo y queda grabada. Sábados 9:30 en el <a href="#stretching-naturaleza">Velódromo</a>.</p>
         </div>
         <div class="caja c-amarillo">
           <h3>Para empezar</h3>
@@ -694,21 +723,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         <div class="ceja">Talleres y experiencias</div>
         <h2>Experiencias para conectar, explorar y expandirte</h2>
         <p>Encuentros y propuestas grupales que integran movimiento consciente, yoga, respiración, meditación, autoconocimiento y bienestar integral.</p>
-        <!-- PROPUESTA DESTACADA: Enero a puro movimiento. Stretching en la naturaleza, sábados de enero 2027, 9:30, Velódromo de Lanús, todas las edades. Valores por privado. -->
-        <div class="exp-destacada" id="stretching-naturaleza">
-          <span class="novedad">☀️ Enero a puro movimiento</span>
-          <div class="cuando">Sábados de enero · 9:30 · Velódromo de Lanús</div>
-          <h3>Stretching en la naturaleza</h3>
-          <p>Arrancá el año moviéndote al aire libre: movilidad y estiramientos para soltar tensiones y sentirte más liviana/o.</p>
-          <ul>
-            <li>Para todas las edades</li>
-            <li>Sin experiencia previa</li>
-            <li>Clases de 1 h 30</li>
-            <li>Traé tu mat o una mantita</li>
-          </ul>
-          <p><strong>Anotate por WhatsApp</strong> y te sumo al grupo.</p>
-          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20anotarme%20en%20Stretching%20en%20la%20naturaleza%20%28s%C3%A1bados%20de%20enero%2C%209%3A30%2C%20Vel%C3%B3dromo%20de%20Lan%C3%BAs%29.">Quiero anotarme</a>
-          <a class="btn btn-borde" href="valores/#velodromo">Ver valores</a>
+        <!-- TALLER PRÓXIMAMENTE: Cuerpo y Encuentro. Taller de 2 h, enero o febrero 2027, fecha y lugar a confirmar. -->
+        <div class="exp-destacada evento-destacado" id="cuerpo-y-encuentro">
+          <span class="novedad">Próximamente</span>
+          <div class="cuando">Taller · Enero o febrero · Fecha a confirmar</div>
+          <h3>🌿 Cuerpo y Encuentro 🌿</h3>
+          <p>Un taller de 2 horas para encontrarnos en movimiento. Muy pronto te cuento la fecha.</p>
+          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana%21%20Quiero%20que%20me%20avises%20cuando%20haya%20fecha%20para%20el%20taller%20Cuerpo%20y%20Encuentro.">Avisame cuando haya fecha</a>
         </div>
         <div class="exp-grid">
           <div><strong>Talleres de movimiento</strong><span>Fechas a confirmar</span></div>
