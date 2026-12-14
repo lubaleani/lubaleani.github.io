@@ -56,6 +56,10 @@ td small{color:var(--suave);font-size:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;background:var(--prof);color:#fff;font-weight:700;text-decoration:none;margin-top:22px}
 .btn:hover{filter:brightness(1.15)}
 :focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+.volver-fijo{position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:10;display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 20px;border-radius:999px;background:var(--prof);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.volver-fijo:hover{filter:brightness(1.15)}
+nav a.atras{border-color:var(--prof);background:var(--prof);color:#fff}
+footer .w{padding-bottom:90px}
 footer{background:var(--prof);color:#D4EFEA;font-size:15px}
 footer .w{padding-block:36px;display:grid;gap:8px}
 footer a{color:#fff;font-weight:700}
@@ -63,13 +67,14 @@ footer a{color:#fff;font-weight:700}
 </head>
 <body>
 <header><div class="w">
-  <a class="volver" href="../"><img src="../images/isotipo.png" alt="" width="26" height="31">← Volver a la página</a>
+  <a class="volver js-volver" href="../"><img src="../images/isotipo.png" alt="" width="26" height="31">← Volver a la página</a>
   <div class="nombre">Luciana Baleani · Expande Holística</div>
   <h1>Valores 2027</h1>
   <p>Clases y acompañamientos organizados según dónde los hacemos: presencial en mi espacio de Lanús, online desde donde estés, o al aire libre los sábados en el Velódromo.</p>
 </div></header>
 
 <nav aria-label="Modalidades"><div class="w">
+  <a class="atras js-volver" href="../">← Volver</a>
   <a href="#lanus">Presencial en Lanús</a>
   <a href="#online">Online</a>
   <a href="#velodromo">Sábados en el Velódromo</a>
@@ -163,5 +168,11 @@ footer a{color:#fff;font-weight:700}
   <p>Valores vigentes desde enero de 2027 para alumnos y consultantes nuevos. Quienes ya vienen mantienen su valor en enero y febrero y pasan a estos valores desde marzo. Los valores se revisan cada 3 o 4 meses.</p>
   <p>WhatsApp +54 9 11 3282-0157 · <a href="https://www.instagram.com/lu.yoga.flex/">@lu.yoga.flex</a> · <a href="../">lubaleani.github.io</a></p>
 </div></footer>
+<a class="volver-fijo js-volver" href="../" aria-label="Volver a la página anterior">← Volver</a>
+<script>{
+const atras=e=>{let mismo=false;try{mismo=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(_){}
+if(mismo&&history.length>1){e.preventDefault();history.back()}};
+for(const a of document.querySelectorAll(".js-volver"))a.addEventListener("click",atras);
+}</script>
 </body>
 </html>
