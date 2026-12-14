@@ -105,6 +105,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .ceja{font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--turquesa-osc)}
 .portada h1{font-family:var(--f-nombre);font-weight:400;font-size:clamp(58px,8.4vw,112px);line-height:.98;letter-spacing:.5px;color:var(--texto)}
 .portada h1 span{display:block}
+.mi-lema{font-family:var(--f-titulo);font-style:italic;font-weight:500;font-size:clamp(28px,3.4vw,40px);line-height:1.15;color:var(--texto);margin:-4px 0 0}
+.mi-lema b{font-style:normal;font-weight:700;color:var(--turquesa-osc)}
+.mi-lema b.arte{color:#B8902F}
 .lema{font-size:16px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--turquesa-osc);padding-top:18px;border-top:2px solid var(--dorado);align-self:flex-start}
 .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 .portada-foto{position:relative;min-width:0}
@@ -386,6 +389,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     <div class="wrap">
       <div class="portada-texto">
         <h1><span>Luciana</span><span>Baleani</span></h1>
+        <!-- LEMA de Luciana: "Movete para transformarte" (se resalta MOVE y ARTE) -->
+        <p class="mi-lema" aria-label="Movete para transformarte"><b>Move</b>te para transform<b class="arte">arte</b></p>
         <p class="lema">Movimiento, bienestar y transformación</p>
         <div class="acciones">
           <a class="btn" href="#clases">Conocé mis clases</a>
