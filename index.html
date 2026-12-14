@@ -187,6 +187,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .clase .act{display:flex;align-items:baseline;gap:8px;font-size:17px;font-weight:700;line-height:1.2}
 .clase .lugar{font-size:15px;color:var(--texto-suave)}
 .clase .lugar a{font-weight:700}
+.dos-tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:20px;margin-top:20px}
+.tipo{background:var(--blanco);border-radius:24px;padding:24px 26px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;border-top:6px solid var(--turquesa)}
+.tipo.t-propias{border-top-color:var(--dorado)}
+.tipo h3{font-size:26px;line-height:1.15}
+.tipo p{font-size:16px;color:var(--texto-suave)}
 .dias-nota{margin-top:16px;font-size:16px;color:var(--texto-suave)}
 /* Con 5 días por fila, la hora va arriba del nombre para que entre todo */
 @media (min-width:1101px){
@@ -597,7 +602,19 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         </div>
       </div>
       <!-- ===== FIN HORARIOS ===== -->
-      <p class="dias-nota">De lunes a jueves son clases grupales y presenciales en Lanús (tocá el nombre del lugar para ver su Instagram). Los viernes, la clase es online. Los sábados, al aire libre en el Velódromo de Lanús.</p>
+      <!-- DOS TIPOS DE CLASES: en espacios (sin valores en la web) y propias (con botón Ver valores) -->
+      <div class="dos-tipos">
+        <div class="tipo t-espacios">
+          <h3>Lunes a jueves · Clases grupales en espacios de Lanús</h3>
+          <p>Las doy en INYO, Opus 20, Worldance y Bunker Gym (tocá el nombre del lugar para ver su Instagram). Cada espacio maneja sus propios valores, que se actualizan seguido. Escribime y te paso la info del grupo que te interese, o te pongo en contacto directo con el lugar.</p>
+          <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20sumarme%20a%20las%20clases%20grupales">Quiero sumarme a las clases grupales</a>
+        </div>
+        <div class="tipo t-propias">
+          <h3>Viernes y sábados · Mis clases</h3>
+          <p>Los viernes, Cuerpo en Movimiento online. Los sábados, al aire libre en el Velódromo de Lanús. Estas las organizo yo, y sus valores están a un toque.</p>
+          <a class="btn btn-borde" href="valores/#online">Ver valores</a>
+        </div>
+      </div>
 
 
       <div class="clases-extra">
@@ -621,10 +638,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       </div>
 
 
-      <div class="centro-acc">
-        <a class="btn btn-wa" href="https://wa.me/5491132820157?text=Hola%20Luciana!%20Quiero%20consultar%20por%20las%20clases%20grupales">Consultar disponibilidad por WhatsApp</a>
-        <a class="btn btn-borde" href="valores/#online">Ver la clase online y el Velódromo</a>
-      </div>
     </div>
   </section>
 
